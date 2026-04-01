@@ -1,0 +1,14 @@
+[package]
+name = "bob-builder-tools"
+version = "3.0.0"
+edition = "2021"
+authors = ["0x13-ByteZer0"]
+
+[[bin]]
+name = "bob_builder"
+path = "bob_builder.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
